@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="logica.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="title">
+            <h1>Calculadora de IMC</h1>
+        </div>
+
+        <div class="opcoes">
+            <p>Você é:</p>
+
+            <input type="radio" id="adulto" name="idade">
+            <label for="adulto">Adulto</label>
+
+            <input type="radio" id="crianca" name="idade">
+            <label for="crianca">Criança</label>
+        </div>
+
+        <div class="genero">
+            <p>Sexo:</p>
+
+            <input type="radio" id="masculino" name="sexo">
+            <label for="masculino">Homem</label>
+
+            <input type="radio" id="feminino" name="sexo">
+            <label for="feminino">Mulher</label>
+        </div>
+
+        <div class="quilos">
+            <label for="peso">Peso (kg)</label>
+            <input type="number" id="peso" placeholder="Ex: 74">
+        </div>
+
+        <div class="tamanho">
+            <label for="altura">Altura (m)</label>
+            <input type="number" id="altura" placeholder="Ex: 1.76">
+        </div>
+
+        <div class="botao">
+            <button>Calcular</button>
+        </div>
+
+        <div class="resultado">
+            <h2>Seu IMC é: 0.00</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>
